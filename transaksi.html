@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <title>Piy'as Parfume</title>
+        <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <header>
+                <h1 align="center">Piy'as Parfume</h1>
+                <p align="center">Varian wangi yang siap mengharumkan harimu</p>
+            </header>
+
+            <nav>
+                <a href="./index.html">Beranda</a>
+                <a href="./produk.html">Produk</a>
+                <a href="./transaksi.html">Transaksi</a>
+                <a href="./tentang.html">Tentang</a>
+             </nav>
+
+        <div class="form-container">
+            <h3 align="center">Form Pemesanan</h3>
+            <form id="form-transaksi">
+                <table>
+                    <tr>
+                        <td><label for="nama">Nama:</label></td>
+                        <td><input type="text" id="nama" name="nama"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="alamat">Alamat:</label></td>
+                        <td><input type="text" id="alamat" name="alamat"></td>
+                    </tr>
+                </table>
+
+                <div class="pilihan-produk">
+                    <div class="kolom">
+                          <h3>Kategori</h3>
+                          <table>
+                              <tr><td><input type="checkbox" id="parfume_pria" name="kategori" value="Parfume Pria"><label for="parfume_pria">Parfume Pria</label></td></tr>
+                              <tr><td><input type="checkbox" id="parfume_wanita" name="kategori" value="Parfume Wanita"><label for="parfume_wanita">Parfume Wanita</label></td></tr>
+                              <tr><td><input type="checkbox" id="parfume_mobil" name="kategori" value="Parfume Mobil"><label for="parfume_mobil">Parfume Mobil</label></td></tr>
+                          </table>
+                    </div>
+                    <div class="kolom">
+                            <h3>Varian Wangi</h3>
+                            <table>
+                                <tr><td><input type="checkbox" id="floral" name="varianWangi" value="Floral"><label for="floral">Floral</label></td></tr>
+                                <tr><td><input type="checkbox" id="woody" name="varianWangi" value="Woody"><label for="woody">Woody</label></td></tr>
+                                <tr><td><input type="checkbox" id="fruity" name="varianWangi" value="Fruity"><label for="fruity">Fruity</label></td></tr>
+                                <tr><td><input type="checkbox" id="oriental" name="varianWangi" value="Oriental"><label for="oriental">Oriental</label></td></tr>
+                                <tr><td><input type="checkbox" id="citrus" name="varianWangi" value="Citrus"><label for="citrus">Citrus</label></td></tr>
+                            </table>
+                    </div>
+                            <div class="kolom">
+                                 <h3>Varian Ukuran dan Kemasan</h3>
+                                 <table>
+                                      <tr>
+                                           <td><input type="checkbox" id="ukuran_15ml_botol_roll_on" name="varianUkuranKemasan" value="15 ml_botol_roll_on" data-harga="20000"><label for="ukuran_15ml_botol_roll_on">15 ml-roll on Rp 20.000</label></td>
+                                           <td><input type="number" id="jumlah_ukuran_15ml_botol_roll_on" class="jumlah-item" min="0" value="0"></td>
+                                      </tr>
+                                      <tr>
+                                            <td><input type="checkbox" id="ukuran_15ml_botol_kaca_spray" name="varianUkuranKemasan" value="15 ml_botol_kaca_spray" data-harga="30000"><label for="ukuran_15ml_botol_kaca_spray">15 ml-botol kaca spray Rp 30.000</label></td>
+                                            <td><input type="number" id="jumlah_ukuran_15ml_botol_kaca_spray" class="jumlah-item" min="0" value="0"></td>
+                                      </tr>   
+                                      <tr>
+                                           <td><input type="checkbox" id="ukuran_15ml_botol_gantung_kayu" name="varianUkuranKemasan" value="15 ml_botol_gantung_kayu" data-harga="20000"><label for="ukuran_15ml_botol_gantung_kayu">15 ml-botol gantung kayu Rp 20.000</label></td>
+                                           <td><input type="number" id="jumlah_ukuran_15ml_botol_gantung_kayu" class="jumlah-item" min="0" value="0"></td>
+                                      </tr>
+                                       <tr>
+                                            <td><input type="checkbox" id="ukuran_50ml_botol_kaca_spray" name="varianUkuranKemasan" value="50 ml_botol_kaca_spray" data-harga="50000"><label for="ukuran_50ml_botol_kaca_spray">50 ml-botol kaca spray Rp 50.000</label></td>
+                                            <td><input type="number" id="jumlah_ukuran_50ml_botol_kaca_spray" class="jumlah-item" min="0" value="0"></td>
+                                       </tr>
+                                       <tr>
+                                             <td><input type="checkbox" id="ukuran_50ml_gift_box" name="varianUkuranKemasan" value="50 ml_gift box" data-harga="70000"><label for="ukuran_50ml_gift_box">50 ml-gift box Rp 70.000</label></td>
+                                             <td><input type="number" id="jumlah_ukuran_50ml_gift_box" class="jumlah-item" min="0" value="0"></td>
+                                       </tr>
+                                       <tr>
+                                             <td><input type="checkbox" id="ukuran_100ml_botol_kaca_spray" name="varianUkuranKemasan" value="100 ml_botol kaca spray" data-harga="85000"><label for="ukuran_100ml_botol_kaca_spray">100 ml-botol kaca spray Rp 85.000</label></td>
+                                             <td><input type="number" id="jumlah_ukuran_100ml_botol_kaca_spray" class="jumlah-item" min="0" value="0"></td>
+                                       </tr>
+                                       <tr>
+                                             <td><input type="checkbox" id="ukuran_100ml_gift_box" name="varianUkuranKemasan" value="100 ml_gift_box" data-harga="100000"><label for="ukuran_100ml_gift_box">100 ml-gift box Rp 100.000</label></td>
+                                             <td><input type="number" id="jumlah_ukuran_100ml_gift_box" class="jumlah-item" min="0" value="0"></td>
+                                      </tr>
+                                    </table>
+                                </div>
+                            </div>
+
+                          <div class="tombol-container">
+                            <button type="submit">Pesan</button>
+                        </div>
+                    </form>
+                </div>
+        <footer>
+            <p>&copy; 2025 Piy'as Parfume</p>
+         </footer>
+         <script src="transaksi.js"></script>    
+    </body>
+</html>

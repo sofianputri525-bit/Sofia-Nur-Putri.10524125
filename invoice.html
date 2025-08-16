@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Struk Pesanan - Piy'as Parfume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 align="center">Piy'as Parfume</h1>
+        <p align="center">Varian wangi yang siap mengharumkan harimu</p>
+    </header>
+
+    <nav>
+        <a href="./index.html">Beranda</a>
+        <a href="./produk.html">Produk</a>
+        <a href="./transaksi.html">Transaksi</a>
+        <a href="./tentang.html">Tentang</a>
+    </nav>
+
+    <main class="invoice-container">
+        <div id="invoice-content">
+            </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Piy'as Parfume</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const params = new URLSearchParams(window.location.search);
+            const invoiceContent = document.getElementById('invoice-content');
+
+            const nama = params.get("nama") || "Tidak Terisi";
+            const alamat = params.get("alamat") || "Tidak Terisi";
+            const pesanan = (params.get("pesanan") || "").split(" || ");
+            const total = params.get("total") || 0;
+
+            const invoiceHTML = `
+                <div class="invoice-header">
+                    <h3>Struk Pemesanan</h3>
+                </div>
+                <div class="invoice-body">
+                    <p><strong>Nama:</strong> ${nama}</p>
+                    <p><strong>Alamat:</strong> ${alamat}</p>
+                    <hr>
+                    <div class="invoice-items">
+                        <h4>Detail Pesanan:</h4>
+                        <ul>
+                            ${pesanan.map(item => `<li>${item}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <hr>
+                    <div class="invoice-total">
+                        <h4>Total Pembayaran:</h4>
+                        <h2>Rp ${Number(total).toLocaleString('id-ID')}</h2>
+                    </div>
+                    <p style="text-align: center; margin-top: 20px;">Terima kasih atas pesanan Anda!</p>
+                </div>
+            `;
+            invoiceContent.innerHTML = invoiceHTML;
+        });
+    </script>
+</body>
+</html>
